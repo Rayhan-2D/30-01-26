@@ -1,0 +1,43 @@
+body {
+    background: linear-gradient(to bottom, #7df0ff, #d95bff);
+    padding-left: 10px;
+}
+
+.bgimage {
+    background-image: url(Elfaria.png);
+    background-size: cover;
+    background-position: top center;
+    height: 1080px;
+    color: rgb(89, 230, 255);
+    text-align: center;
+    text-shadow: 2px 2px 4px rgba(232, 56, 255, 0.5);
+}
+
+.bgposition {
+    background-image: url(Elfaria.png);
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 600px;
+    color: rgb(59, 232, 255);
+    text-align: center;
+    text-shadow: 2px 2px 4px rgb(255, 131, 131);
+}
+
+.gradient1 {
+    height: fit-content;
+    background-image: linear-gradient(to bottom right, #ee2eff, #40e2ff, #f0ff1c, #ffc710, #ff2600);
+    height: 250px;
+}
+
+.gradient2 {
+    height: fit-content;
+    background-image: radial-gradient(circle, #10367d, #ebebeb, #212842 );
+    height: 250px;
+}
+
+.gradient3 {
+    height: fit-content;
+    background-image: linear-gradient(to bottom, #9a0002, #efe6de, #4b3935, #f0e7d5);
+    height: 250px;
+}
